@@ -1,0 +1,38 @@
+{
+  "name": "Chiến Thần HSK (Claude)",
+  "short_name": "CTHSK",
+  "description": "Chinh phục HSK 1–9, từng trận một.",
+  "lang": "vi",
+  "start_url": "/ChienThanHSK-Claude/#/lo-trinh",
+  "scope": "/ChienThanHSK-Claude/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFF9F0",
+  "theme_color": "#D62828",
+  "icons": [
+    {
+      "src": "/ChienThanHSK-Claude/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/ChienThanHSK-Claude/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/ChienThanHSK-Claude/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/ChienThanHSK-Claude/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

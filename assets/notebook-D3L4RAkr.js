@@ -1,0 +1,1 @@
+import{h as s,i as m}from"./index-CItHhQEM.js";const r=s()(m(o=>({items:[],toggle:e=>o(t=>({items:t.items.some(i=>i.zh===e.zh)?t.items.filter(i=>i.zh!==e.zh):[{...e,at:Date.now()},...t.items]})),remove:e=>o(t=>({items:t.items.filter(i=>i.zh!==e)}))}),{name:"cthsk-notebook",partialize:({items:o})=>({items:o})}));export{r as u};
