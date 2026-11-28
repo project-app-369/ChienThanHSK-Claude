@@ -2,4 +2,5 @@
 
 Public web build: https://project-app-369.github.io/ChienThanHSK-Claude/
 
-This repository contains compiled website assets only. Source commit: 51203d549c65c924ce36aa50627079d0aac211be.
+Modern Chinese-learning design, accessible light/dark themes and reduced-motion support.
+This repository contains compiled website assets only. Source commit: 67cef81b681bd656548d705cef95b53ed9ad7a20.

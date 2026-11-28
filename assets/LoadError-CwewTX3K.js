@@ -1,0 +1,1 @@
+import{u as n,j as r,B as s}from"./index-zujVyE2F.js";import{E as a}from"./EmptyState-BzA4-F-3.js";function i({onRetry:t}){const{t:o}=n();return r.jsx(a,{title:o("common.error"),mood:"sad",children:r.jsx(s,{variant:"secondary",onClick:t,children:o("common.retry")})})}export{i as L};

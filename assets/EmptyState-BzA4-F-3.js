@@ -1,0 +1,1 @@
+import{j as e,M as a}from"./index-zujVyE2F.js";function i({title:s,children:t,mood:x="idle"}){return e.jsxs("div",{className:"flex flex-col items-center gap-3 px-6 py-10 text-center",children:[e.jsx(a,{mood:x,size:96}),e.jsx("p",{className:"text-lg font-semibold",children:s}),t&&e.jsx("div",{className:"text-sm text-muted",children:t})]})}export{i as E};

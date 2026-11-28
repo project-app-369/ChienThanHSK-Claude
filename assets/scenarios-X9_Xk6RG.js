@@ -1,1 +1,0 @@
-import{_ as n,z as r,X as e}from"./index-CItHhQEM.js";import{a as s}from"./stages-Ut1LYZ3f.js";const c=r.array(e);let a=null;function l(){return a||(a=n(()=>import("./scenarios-Cl-t5p8s.js"),[]).then(t=>c.parse(t.default)),a.catch(()=>a=null)),a}async function _(t){const o=t.match(/^d-(hsk\d)-/)?.[1];return(o?(await s(o)).dialogues:await l()).find(i=>i.id===t)}export{_ as f,l};

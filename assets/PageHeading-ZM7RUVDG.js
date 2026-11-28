@@ -1,0 +1,1 @@
+import{j as e}from"./index-zujVyE2F.js";function r({title:a,description:n,glyph:s}){return e.jsxs("header",{className:"page-heading",children:[e.jsxs("div",{children:[e.jsx("h1",{children:a}),e.jsx("p",{children:n})]}),e.jsx("span",{className:"heading-glyph",lang:"zh-Hant","aria-hidden":"true",children:s})]})}export{r as P};
